@@ -79,7 +79,5 @@ What makes this more then just your standard chess game, in VR I have made it po
 ## 6. Reflection
 At the beginning chess seemed like a nice game to choose for a tabletop VR assignment as the rules are well known to me and are fixed. It turned out to be a fun and good test for me after the tutorials but it was a difficult test aswell as I ran into many problems along the way. This chess game had no room for loose interactions as even if a piece landed half a square off or the wrong piece was grabbed the game would break. Making the board's logic and VR interactions agree and work with each other was the hardest test of this project but I learned so much from this project. I am proudest of being able to figure out every piece's logic in the game and making the chess game fully interactable and work all the way down to checkmate. Something if I had more time on my hands is implement ai so that the player can play on their own against an ai opponent with different level difficulty and logic behind them. 
 
-`[TODO: Link]`. The project was kept in git with regular commits and descriptive messages throughout development.
-
 
 
